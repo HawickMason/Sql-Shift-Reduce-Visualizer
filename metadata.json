@@ -1,0 +1,5 @@
+{
+  "name": "SQL Shift-Reduce Visualizer",
+  "description": "A dark-themed interactive visualization of an SQL Shift-Reduce parser. Input SQL queries and watch the parser stack and buffer evolve step-by-step.",
+  "requestFramePermissions": []
+}
